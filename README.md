@@ -16,7 +16,7 @@ DENIX — музыкальное приложение для Windows 10 и 11. �
 ## Как установить
 
 1. Открой [Releases](https://github.com/URdpfix/DENIX/releases/latest).
-2. Скачай `Setup.exe` из раздела **Assets**.
+2. Скачай `denix.exe` из раздела **Assets**.
 3. Запусти установщик и следуй подсказкам.
 
 ## Как включить распознавание
